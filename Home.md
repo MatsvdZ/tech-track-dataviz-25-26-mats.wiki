@@ -32,3 +32,11 @@ Ik downloade JQuery via de site, en maakte op de RDW een developer account aan, 
 <img width="817" height="386" alt="Screenshot 2025-10-28 at 16 25 10" src="https://github.com/user-attachments/assets/8fba4fd4-8ea5-4451-8fd3-9f77ad9b6fea" />
 
 Ook kon ik de limit hoger maken doordat ik gebruik maak van de app token.
+
+
+## Week 3
+
+Op de maandag begonnen we met feedback krijgen en geven aan elkaar. Ik zat samen met James en met ... kreeg de volgende feedback:
+
+- Als je niet zo zeer in gaat op de look van de grafieken, focus je dan vooral op de data die erachter zit.
+- 
