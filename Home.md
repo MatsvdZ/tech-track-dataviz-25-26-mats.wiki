@@ -40,3 +40,9 @@ Op de maandag begonnen we met feedback krijgen en geven aan elkaar. Ik zat samen
 
 - Als je niet zo zeer in gaat op de look van de grafieken, focus je dan vooral op de data die erachter zit.
 - 
+
+
+Op dinsdag hebben we geoefend met in Codepen met joins.
+<img width="1728" height="935" alt="Screenshot 2025-11-05 at 12 15 51" src="https://github.com/user-attachments/assets/f897c5cb-afa9-47c2-865b-97bea01d9f35" />
+
+Op woensdag
