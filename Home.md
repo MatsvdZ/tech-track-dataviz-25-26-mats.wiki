@@ -39,10 +39,11 @@ Ook kon ik de limit hoger maken doordat ik gebruik maak van de app token.
 Op de maandag begonnen we met feedback krijgen en geven aan elkaar. Ik zat samen met James en met ... kreeg de volgende feedback:
 
 - Als je niet zo zeer in gaat op de look van de grafieken, focus je dan vooral op de data die erachter zit.
-- 
+- Probeer het verhaal dat je wilt vertellen echt duidelijk te maken, niet alleen visueel, maar ook textueel.
 
 
 Op dinsdag hebben we geoefend met in Codepen met joins.
 <img width="1728" height="935" alt="Screenshot 2025-11-05 at 12 15 51" src="https://github.com/user-attachments/assets/f897c5cb-afa9-47c2-865b-97bea01d9f35" />
 
-Op woensdag
+Op woensdag gingen we wederom in Codepen aan de slag, maar dit keer met scales.
+<img width="910" height="496" alt="Screenshot 2025-11-10 at 14 00 41" src="https://github.com/user-attachments/assets/a71368c6-474d-4d4b-8628-40305d2173c1" />
