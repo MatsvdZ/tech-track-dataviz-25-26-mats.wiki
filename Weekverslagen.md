@@ -48,3 +48,5 @@ Op woensdag gingen we wederom in Codepen aan de slag, maar dit keer met scales.
 
 
 ## Week 5
+Op de maandag hebben we user tests gedaan met elkaar, om zo elkaars ontwerp te testen, en om te kijken waar dit verbeterd kon worden. Ik heb mijn Figma design getest met Mohamed Ziani, die mij zeer goede feedback heeft gegeven zoals je kunt zien in het user test formulier hieronder. Het belangrijkste punt wat ik hier uit haalde was dat ik wat uitgebreider mijn verhaal moet vertellen en eventueel wat meer context, omdat deze wel handig is om de data te begrijpen.
+![IMG_1713](https://github.com/user-attachments/assets/ab3f937e-1f1b-4521-9186-0bbf27e03436)
