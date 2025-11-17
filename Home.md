@@ -9,13 +9,13 @@ Interactieve visualisaties te maken met D3 van externe real-time data.
 Werken met front-end frameworks zoals Svelte en denken in componenten.
 Betekenisvolle animatie en / of storytelling toe te passen in je visualisatie.
 Complexe programma's (code) te refactoren, debuggen en lezen.
-Daarbij werk je aan deze competenties:
 
-Oriënteren en begrijpen (20%)
-Je exploreert verschillende databronnen en komt tot een onderbouwd narratief
-Verbeelden en Conceptualiseren (20%)
-(je ontwerpt een User Interface (vormgeving, interactie en storytelling) die past bij de data die wordt gevisualiseerd)
-Prototypen en Uitwerken (40%)
-(je realiseert een werkend prototype met d3 en Svelte, warbij je aandacht hebt voor data handling en ook voor het schrijven van overdraagbare, onderhoudbare code
-Vakkundig en onderzoekend ontwerpen (20%)
-(je verantwoordt één technische keuze door middel van onderzoek)
+Daarbij werk ik aan de volgende competenties:
+
+**Oriënteren en begrijpen,**
+
+**Verbeelden en Conceptualiseren,**
+
+**Prototypen en Uitwerken,**
+
+**Vakkundig en onderzoekend ontwerpen**
