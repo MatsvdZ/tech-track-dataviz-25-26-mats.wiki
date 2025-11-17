@@ -1,4 +1,5 @@
 # Minor datavisualisatie tech track
+Welkom bij mijn wiki over mijn project: **ElectraNed**
 
 De eindopdracht van de tech track is relatief eenvoudig: ontwerp en maak een betekenisvolle, interactieve datavisualisatie. 
 
@@ -28,10 +29,10 @@ Dit doe ik door de datasets van de RDW (Rijksdienst voor het Wegverkeer) te gebr
 
 Linkjes naar de andere pagina's van dit project:
 
-[Projectopdracht & Doelen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Projectopdracht-&-Doelen)
-[Weekverslagen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Weekverslagen)
-[Technische Documentatie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Technische-Documentatie)
-[Visualisatie ontwerp](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Visualisatie%E2%80%90ontwerp)
-[Datasets & Dataverwerking](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking)
-[Conclusie & reflectie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Conclusie-&-Reflectie)
+- [Projectopdracht & Doelen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Projectopdracht-&-Doelen)
+- [Weekverslagen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Weekverslagen)
+- [Technische Documentatie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Technische-Documentatie)
+- [Visualisatie ontwerp](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Visualisatie%E2%80%90ontwerp)
+- [Datasets & Dataverwerking](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking)
+- [Conclusie & reflectie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Conclusie-&-Reflectie)
 
