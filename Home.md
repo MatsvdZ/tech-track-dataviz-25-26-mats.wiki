@@ -19,3 +19,19 @@ Daarbij werk ik aan de volgende competenties:
 **Prototypen en Uitwerken,**
 
 **Vakkundig en onderzoekend ontwerpen**
+
+# Mijn idee
+
+Voor mijn ontwerp heb ik gekozen om de toename, maar ook de verschillende soorten van het elektrisch rijden in Nederland te laten zien door verschillende visualisaties te maken die dit verhaal ondersteunen. Ook vertel ik erbij waarom en hoe dit tot stand is gekomen. 
+
+Dit doe ik door de datasets van de RDW (Rijksdienst voor het Wegverkeer) te gebruiken. Meer hierover kun je [hier](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking) lezen.
+
+Linkjes naar de andere pagina's van dit project:
+
+[Projectopdracht & Doelen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Projectopdracht-&-Doelen)
+[Weekverslagen](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Weekverslagen)
+[Technische Documentatie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Technische-Documentatie)
+[Visualisatie ontwerp](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Visualisatie%E2%80%90ontwerp)
+[Datasets & Dataverwerking](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking)
+[Conclusie & reflectie](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Conclusie-&-Reflectie)
+
