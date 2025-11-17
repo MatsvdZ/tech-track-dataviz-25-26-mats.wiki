@@ -14,7 +14,7 @@ Ik leer tijdens de Tech Track hoe ik data kan fetchen via verschillende API' (in
 Het is dus de bedoeling om de rouwe data om te zetten naar een begrijpelijke dataset die klaar is voor visualisaties.
 
 ### Visualisaties maken met D3
-Tijdens dit project gebruik ik 
+Tijdens dit project gebruik ik de D3 library 
 
 
 ### Werken met Svelte & component-denken
@@ -23,5 +23,5 @@ Tijdens dit project gebruik ik
 
 ### Storytelling & visueel
 
-### Refactoren, debuggen en complexe code bergrijpen
+### Refactoren, debuggen en complexe code begrijpen
 
