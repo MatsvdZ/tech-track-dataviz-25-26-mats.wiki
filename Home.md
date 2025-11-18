@@ -1,4 +1,4 @@
-# Minor datavisualisatie tech track
+# 💻 Minor datavisualisatie tech track
 Welkom bij mijn wiki over mijn project: **ElectraNed**
 
 De eindopdracht van de tech track is relatief eenvoudig: ontwerp en maak een betekenisvolle, interactieve datavisualisatie. 
@@ -21,7 +21,7 @@ Daarbij werk ik aan de volgende competenties:
 
 **Vakkundig en onderzoekend ontwerpen**
 
-# Mijn idee
+# 💡 Mijn idee
 
 Voor mijn ontwerp heb ik gekozen om de toename, maar ook de verschillende soorten van het elektrisch rijden in Nederland te laten zien door verschillende visualisaties te maken die dit verhaal ondersteunen. Ook vertel ik erbij waarom en hoe dit tot stand is gekomen. 
 
