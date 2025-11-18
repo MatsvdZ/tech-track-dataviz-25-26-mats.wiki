@@ -48,3 +48,14 @@ Wat ook belangrijk is, is het technisch leren denken. Dit doe ik door te oefenen
 - Het analyseren van performance en efficiënt werken met grote datasets.
 
 Dit helpt mij om zo technisch vaardiger te worden.
+
+## Ontwerpcompetenties
+Naast de technische leerdoelen hebben we tijdens dit project ook weer de competenties.
+
+### Oriënteren en Begrijpen
+
+### Verbeelden en Conceptualiseren
+
+### Prototypen en Uitwerken
+
+### Vakkundig en Onderzoekend Ontwerpen
