@@ -1,9 +1,9 @@
-## Projectopdracht
+## 💻 Projectopdracht
 De eindopdracht van de Tech Track is om een betekenisvolle datavisualisatie te ontwerpen en te maken. De visualisatie moet gebaseerd zijn op real-time data. De visualisatie moet niet alleen technisch werken, maar het moet ook iets vertellen. Dat maakt dit project een combinatie van data-onderzoek, ontwerp en coderen. 
 
 Tijdens mijn project werk ik aan verschillende vaardigheden en leerdoelen die mij helpen om te komen tot een eindproduct:
 
-## Doelen
+## 🥅 Doelen
 ### Externe data ophalen, opschonen en transformeren
 Ik leer tijdens de Tech Track hoe ik data kan fetchen via verschillende API' (in mijn geval de RDW API), maar ook hoe ik grote datasets filter, structureer en deze omzet naar bruikbare formaten. Dit doe ik door:
 
@@ -13,7 +13,7 @@ Ik leer tijdens de Tech Track hoe ik data kan fetchen via verschillende API' (in
 
 Het is dus de bedoeling om de ruwe data om te zetten naar een begrijpelijke dataset die klaar is voor visualisaties.
 
-### Visualisaties maken met D3
+### 🎨 Visualisaties maken met D3
 Tijdens dit project gebruik ik de D3 library waarmee ik interactieve visualisaties kan maken. Ik richt me vooral op:
 
 - Het koppelen van data aan DOM-elementen (data joins)
@@ -22,7 +22,7 @@ Tijdens dit project gebruik ik de D3 library waarmee ik interactieve visualisati
 
 Mijn visualisaties moeten mijn verhaal ondersteunen en een duidelijke betekenis hebben.
 
-### Werken met Svelte & component-denken
+### 🧠 Werken met Svelte & component-denken
 Een van de dingen die we leren is het werken met een framework, in dit geval Sveltekit. Dit kan ik gebruiken om bijvoorbeeld:
 
 - functionaliteit op te splitsen in componenten
@@ -30,7 +30,7 @@ Een van de dingen die we leren is het werken met een framework, in dit geval Sve
 
 Dit helpt me om mijn project onderhoudbaar te maken
 
-### Storytelling & visueel
+### 📚 Storytelling & visueel
 Een datavisualisatie is niet alleen informatief, maar moet ook een verhaal vertellen. Zo moet ik nadenken over:
 
 - Visuele keuzes (en deze onderbouwen)
@@ -39,7 +39,7 @@ Een datavisualisatie is niet alleen informatief, maar moet ook een verhaal verte
 
 De visualisaties moeten dus duidelijk maken waarom de data relevant is, en wat dit betekent.
 
-### Refactoren, debuggen en complexe code begrijpen
+### 👨🏼‍💻 Refactoren, debuggen en complexe code begrijpen
 Wat ook belangrijk is, is het technisch leren denken. Dit doe ik door te oefenen met:
 
 - Het debuggen van API-fouten
