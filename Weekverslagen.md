@@ -70,3 +70,7 @@ Op de donderdag heb ik verder gewerkt aan mijn donutchart, waardoor ik nu een mo
 <img width="480" height="398" alt="Screenshot 2025-11-21 at 13 45 40" src="https://github.com/user-attachments/assets/768c3781-ba6a-4a4d-a43e-979296a3d593" />
 
 Ik wil wel nog wat aanpassingen maken aan het design, en mogelijk labels ect toevoegen, maar dat komt als ik de puntjes op de i ga zetten.
+op de vrijdag
+
+
+node-cache
