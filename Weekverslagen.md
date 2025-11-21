@@ -53,3 +53,20 @@ Op woensdag gingen we wederom in Codepen aan de slag, maar dit keer met scales.
 Op de maandag hebben we user tests gedaan met elkaar, om zo elkaars ontwerp te testen, en om te kijken waar dit verbeterd kon worden. Ik heb mijn Figma design getest met Mohamed Ziani, die mij zeer goede feedback heeft gegeven zoals je kunt zien in het user test formulier hieronder. Het belangrijkste punt wat ik hier uit haalde was dat ik wat uitgebreider mijn verhaal moet vertellen en eventueel wat meer context, omdat deze wel handig is om de data te begrijpen.
 ![IMG_1713](https://github.com/user-attachments/assets/ab3f937e-1f1b-4521-9186-0bbf27e03436)
 ![IMG_1714](https://github.com/user-attachments/assets/f600ecde-e865-4353-853a-fd46be8d0285)
+
+Op dinsdag ben ik aan de slag gegaan met het coderen van mijn gemaakte design. Dit heb ik gedaan op de manier zoals ik die heb geleerd tijdens front-end development, waar we de opdracht hadden een website helemaal na te coderen. 
+
+<img width="1728" height="960" alt="Screenshot 2025-11-19 at 14 20 36" src="https://github.com/user-attachments/assets/cb14f741-5718-416b-976f-bc883611fa04" />
+<img width="1728" height="963" alt="Screenshot 2025-11-19 at 14 20 58" src="https://github.com/user-attachments/assets/9ca037a5-1aee-49e9-b112-179a0160f730" />
+
+Op de woensdag hebben we een codereview gedaan, waarbij we feedback kregen op onze code en ook feedback moesten geven. Ik heb dit gedaan met Vera.
+
+![IMG_1715](https://github.com/user-attachments/assets/1a2f56f9-84c3-4d23-aaf5-c69072c4658a)
+![IMG_1716](https://github.com/user-attachments/assets/a64d7fad-75fe-4834-9259-2c1df6ceeac3)
+Op basis van de feedback die ik hierop heb gekregen, ben ik van plan mijn mappen en files op te schonen, zodat de ongebruikte bestanden weg zijn, en er duidelijk te vinden is waar je naar opzoek bent. Ook ben ik van plan mijn lange functies nog op te splitsen, zodat dit niet een hele lange rits wordt, maar dit ga ik aan het einde proberen, wanneer alles werkt.
+
+Op de donderdag heb ik verder gewerkt aan mijn donutchart, waardoor ik nu een mooie animatie heb wanneer deze voor het eerst in beeld komt, en dat je kan filteren door op de legenda te klikken.
+
+<img width="480" height="398" alt="Screenshot 2025-11-21 at 13 45 40" src="https://github.com/user-attachments/assets/768c3781-ba6a-4a4d-a43e-979296a3d593" />
+
+Ik wil wel nog wat aanpassingen maken aan het design, en mogelijk labels ect toevoegen, maar dat komt als ik de puntjes op de i ga zetten.
