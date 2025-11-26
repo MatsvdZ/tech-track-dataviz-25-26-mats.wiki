@@ -97,6 +97,7 @@ Tijdens het uitwerken let ik op:
 Ik verantwoord één technische keuze op basis van onderzoek. Namelijk:
 
 - Server-side query-opbouw en data-afhandeling in SvelteKit
-Meer hier over in [Datasets & Dataverwerking](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking)
+
+**Meer hier over in [Datasets & Dataverwerking](https://github.com/MatsvdZ/tech-track-dataviz-25-26-mats/wiki/Datasets-&-Dataverwerking)**
 
 Bij deze competentie bewijs ik dat ik niet zomaar iets kies, maar dat ik technologie inzet op basis van argumenten, onderzoek en afwegingen.
