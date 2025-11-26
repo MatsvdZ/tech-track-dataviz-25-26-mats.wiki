@@ -96,6 +96,6 @@ Tijdens het uitwerken let ik op:
 ### Vakkundig en Onderzoekend Ontwerpen
 Ik verantwoord één technische keuze op basis van onderzoek. Namelijk:
 
-- Waarom gebruik ik bepaalde RDW-endpoints of query-strategieën?
+- Server-side query-opbouw en data-afhandeling in SvelteKit
 
 Bij deze competentie bewijs ik dat ik niet zomaar iets kies, maar dat ik technologie inzet op basis van argumenten, onderzoek en afwegingen.
