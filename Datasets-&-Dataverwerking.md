@@ -63,8 +63,27 @@ De ruwe data heeft een aantal problemen:
 # Data opschonen
 Hieronder staat hoe ik map, filter en reduce precies toepas in mijn eigen API-routes.
 
+## Data filtering
 
+Omdat de RDW miljoenen rijen bevat, haal ik alleen op wat ik nodig heb. Dat doe ik op de volgende manier:
 
+<img width="1381" height="78" alt="Screenshot 2025-11-26 at 03 22 15" src="https://github.com/user-attachments/assets/fade343d-7369-4a3e-b306-5221a6b3f326" />
+
+Hiermee haal ik alleen voertuigen op die een een datum_eerste_toelating hebben die later is dan een bepaald jaar.
+
+in `/api/verkoop_per_jaar` filter ik eerst voertuigen op soort:
+
+<img width="856" height="73" alt="Screenshot 2025-11-26 at 03 24 37" src="https://github.com/user-attachments/assets/81addb66-2ca9-4f33-8c59-77a53a2480c0" />
+
+Zo verwijder ik voertuigen die niet relevant zijn voor mijn visualisaties. 
+
+## Data transformatie (map)
+
+RDW geeft geen jaartal terug, alleen een datum. Daarom gebruik ik:
+
+`date_extract_y(datum_eerste_toelating_dt) as jaar`
+
+In mijn code maak ik van elk voertuig een klein object:
 
 
 
