@@ -8,5 +8,5 @@
 - https://observablehq.com/@d3/hierarchical-bar-chart
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
 - https://vercel.com
-- ChatGPT
+- https://chatgpt.com/
 
