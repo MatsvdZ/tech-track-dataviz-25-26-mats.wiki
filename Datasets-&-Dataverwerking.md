@@ -77,22 +77,40 @@ in `/api/verkoop_per_jaar` filter ik eerst voertuigen op soort:
 
 Zo verwijder ik voertuigen die niet relevant zijn voor mijn visualisaties. 
 
-## Data transformatie (map)
+## Opschonen
+Ik haal elektrische kentekens op en zet deze in een set:
 
-RDW geeft geen jaartal terug, alleen een datum. Daarom gebruik ik:
+<img width="697" height="103" alt="Screenshot 2025-11-26 at 03 59 35" src="https://github.com/user-attachments/assets/7591666d-9851-4aa7-b7ce-2b50834d5d56" />
 
-`date_extract_y(datum_eerste_toelating_dt) as jaar`
+Waarom? Omdat dit sneller is dan een array bij miljoenen kentekens.
 
-In mijn code maak ik van elk voertuig een klein object:
+Voor mijn linechart heb ik jaren nodig. In plaats van map/filter op elk item te doen, gebruik ik een accumulator-object waarin elk jaar wordt opgebouwd:
 
+<img width="613" height="416" alt="Screenshot 2025-11-26 at 04 02 35" src="https://github.com/user-attachments/assets/9f6725f2-761e-4155-a33a-d2c64fb02f66" />
 
+Dit is veel efficiënter dan eerste filteren, dan mappen en dan reduceren. Hier gebeurt alles in één loop.
 
-•	Voorbeeld van ruwe data
-•	Uitleg van opschonen, map/filter/reduce
-•	Hoe je van “rommel-data” → “visualisatie-klare data” gaat
-•	Limieten, problemen, edge cases
+## Data transformeren naar visualisatie-ready formaat
 
-# Technische keuze
+Uit het telling object:
+
+`{
+  "2020": { Benzine: 123456, Elektrisch: 3456 },
+  "2021": { Benzine: 120000, Elektrisch: 7000 }
+}`
+
+maak ik: 
+
+`[
+  { jaar: 2020, Benzine: 123456, Elektrisch: 3456 },
+  { jaar: 2021, Benzine: 120000, Elektrisch: 7000 }
+]`
+
+Zodat D3.js er direct mee kan werken.
+
+<img width="325" height="170" alt="Screenshot 2025-11-26 at 04 06 07" src="https://github.com/user-attachments/assets/042049fd-f0b4-4d25-9ca4-6ec7727d2f27" />
+
+# Technische keuze (inclusief limitaties)
 
 Mijn uiteindelijke technische keuze was: client-verzoeken niet rechtstreeks naar de RDW laten gaan, maar via eigen API-routes mét caching en parallelle data-fetching.
 
